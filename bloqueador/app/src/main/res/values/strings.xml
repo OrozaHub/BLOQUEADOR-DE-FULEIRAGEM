@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <string name="app_name">Bloqueador</string>
-    <string name="accessibility_service_description">Monitora a barra de endereços do Google Chrome para bloquear o acesso a redes sociais configuradas.</string>
-</resources>
